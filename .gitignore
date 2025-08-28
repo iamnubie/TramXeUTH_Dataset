@@ -1,0 +1,11 @@
+# Bỏ thư mục môi trường ảo
+.venv/
+
+# Bỏ dataset
+dataset/
+
+# Bỏ thư mục output
+runs/
+
+# Bỏ file model nặng
+*.pt
